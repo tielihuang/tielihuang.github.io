@@ -3,7 +3,7 @@ project:
 
 website:
   title: "Tieli Huang"
-  site-url: "https://cindy318.github.io"
+  site-url: "https://tielihuang.github.io"
   navbar:
     left:
       - href: index.qmd
