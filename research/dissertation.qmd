@@ -1,0 +1,29 @@
+---
+title: "Dissertation"
+---
+
+## Chinese Concepts of World Order: From Rhetoric to Institutionalization
+
+*Doctoral Dissertation, Department of Political Science, University of Massachusetts Amherst*  
+**Defense Expected:** March 2027  
+**Committee:** MJ Peterson (Chair), Ka Zeng, Stephen R. Platt
+
+### Overview
+
+This dissertation examines how and why China’s alternative concepts of global governance move from unilateral diplomatic rhetoric to institutionalization across multilateral organizations. Focusing on three flagship initiatives—the **Community of Shared Future for Mankind (CSFM)**, **New Type of International Relations (NTIR)**, and the **Global Development Initiative (GDI)**—the project explains variation in how these concepts are adopted, contested, and adapted across different international venues, and traces how they reshape the U.S.-led liberal international order.
+
+### Theoretical Framework & Measurement
+
+Existing scholarship often treats diplomatic slogans either as cheap talk or as uniform signs of revisionism. To capture variation systematically, I develop an original **four-point ordinal scale of institutional depth** that distinguishes superficial rhetorical references from deeper procedural, programmatic, and normative embedding within international organizations.
+
+### Data & Methodology
+
+* **Corpus & Coverage:** Original dataset of **44,231 multilateral documents** spanning **twelve international venues**.
+* **Methods:** Combines automated text analysis and natural language processing (in R and Python) with qualitative content analysis and institutional case studies across UN bodies, including the UN General Assembly and the UN Human Rights Council.
+
+### Related Papers & Chapters
+
+* **[Same Venue, Different Depths? Tracking Chinese Diplomatic Concepts across UN Bodies](same-venue.qmd)** *(Manuscript in preparation)*
+* **[China's "New Types of International Relations" in World Politics](ntir.qmd)** *(Manuscript in preparation)*
+* **China's "Community of Shared Future for Mankind" and Its Normative Embedding at the UN Human Rights Council** *(Presented at NPSA, November 2026)*
+* **Measuring Institutional Depth: Chinese Concepts of World Order in International Organizations** *(Presented at IPSA-WIPS, July 2026)*
