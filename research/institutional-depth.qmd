@@ -1,0 +1,22 @@
+---
+title: "Measuring Institutional Depth"
+---
+
+## Measuring Institutional Depth: Chinese Concepts of World Order in International Organizations
+
+*Conference Paper · IPSA Work-in-Progress Sessions (IPSA-WIPS), Online — July 2026*  
+**Panel:** RC36 Reconceptualising Political Power in the Global South: Structures, Configurations, and Scalar Transformations  
+**Author:** Tieli Huang
+
+### Overview
+
+This paper develops an empirical framework to measure how deeply China’s alternative global governance concepts—including the **Community of Shared Future for Mankind (CSFM)**, **New Type of International Relations (NTIR)**, and the **Global Development Initiative (GDI)**—become embedded across multilateral institutions.
+
+### Research Design & Methods
+
+* **Measurement Scale:** Introduces an original **four-point ordinal scale of institutional depth** that distinguishes superficial rhetorical references from procedural, programmatic, and normative institutionalization.
+* **Data & Methods:** Applies computational text analysis in R and Python paired with qualitative validation across a multi-venue corpus of international organization documents.
+
+### Status
+
+* Presented at the IPSA Work-in-Progress Sessions (IPSA-WIPS), July 2026. *(Abstract and draft updates can be edited directly in `research/institutional-depth.qmd`.)*

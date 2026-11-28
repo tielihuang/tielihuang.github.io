@@ -28,6 +28,8 @@ website:
         - research/dissertation.qmd
         - research/same-venue.qmd
         - research/ntir.qmd
+        - research/csfm-unhrc.qmd
+        - research/institutional-depth.qmd
     - id: teaching
       title: "Teaching"
       style: "docked"

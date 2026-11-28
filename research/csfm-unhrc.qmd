@@ -1,0 +1,22 @@
+---
+title: "CSFM at the UN Human Rights Council"
+---
+
+## China's "Community of Shared Future for Mankind" and Its Normative Embedding at the UN Human Rights Council
+
+*Conference Paper · Northeastern Political Science Association (NPSA), Providence, RI — November 2026*  
+**Panel:** Statecraft, Mediation, and Legitimacy  
+**Author:** Tieli Huang
+
+### Overview
+
+This paper investigates how China promotes its flagship diplomatic concept, the **"Community of Shared Future for Mankind" (CSFM)**, within the United Nations Human Rights Council (UNHRC). It examines the mechanisms through which state-promoted global governance rhetoric achieves normative embedding in multilateral human rights resolutions, alongside patterns of state contestation and coalition support.
+
+### Research Design & Methods
+
+* **Normative & Institutional Analysis:** Traces the introduction, textual framing, and adoption of CSFM language across UNHRC resolutions, debates, and sponsorship coalitions.
+* **Methods:** Combines automated text analysis in R and Python with qualitative content analysis of official UNHRC records.
+
+### Status
+
+* Presented at the Northeastern Political Science Association (NPSA) Annual Meeting, Providence, RI (November 2026). *(Abstract and draft updates can be edited directly in `research/csfm-unhrc.qmd`.)*
