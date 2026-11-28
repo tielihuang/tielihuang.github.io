@@ -24,7 +24,7 @@ University of Massachusetts Amherst
 ::: {.column width="64%"}
 Welcome! I am a Ph.D. candidate in the Department of Political Science at the University of Massachusetts Amherst (expected May 2027), specializing in international norm governance and international institutions.
 
-My dissertation, *Chinese Concepts of World Order: From Rhetoric to Institutionalization*, explains variation in how China’s alternative global governance concepts are adopted and adapted across multilateral venues. I trace when and how state-promoted diplomatic rhetoric becomes embedded in international institutions.
+My dissertation, [*Chinese Concepts of World Order: From Rhetoric to Institutionalization*](research/dissertation.qmd), explains variation in how China’s alternative global governance concepts are adopted and adapted across multilateral venues. I trace when and how state-promoted diplomatic rhetoric becomes embedded in international institutions.
 
 I hold an M.A. in Political Communication from East China Normal University and a B.A. in Journalism and Communication from Heilongjiang University. During 2016–2017, I was an exchange student at Kyushu University in Fukuoka, Japan.
 
@@ -37,8 +37,8 @@ You can download my CV (updated November 2026) [here](cv/cv_nov_27_26.pdf){downl
 
 ### Dissertation Research
 
-1. **Chinese Concepts of World Order: From Rhetoric to Institutionalization** *(Defense Expected: March 2027)*  
-   Committee: MJ Peterson (Chair), Ka Zeng, Stephen R. Platt
+1. **[Chinese Concepts of World Order: From Rhetoric to Institutionalization](research/dissertation.qmd)** *(Defense Expected: March 2027)*  
+   Committee: MJ Peterson (Chair), Ka Zeng, Stephen R. Platt · [Project details →](research/dissertation.qmd)
 
    <details>
    <summary>Abstract</summary>
@@ -49,16 +49,6 @@ You can download my CV (updated November 2026) [here](cv/cv_nov_27_26.pdf){downl
 
 ### Work in Progress
 
-1. **Same Venue, Different Depths? Tracking Chinese Diplomatic Concepts across UN Bodies** *(2026, Manuscript in preparation)*
+1. **[Same Venue, Different Depths? Tracking Chinese Diplomatic Concepts across UN Bodies](research/same-venue.qmd)** *(2026, Manuscript in preparation)* · [Project details →](research/same-venue.qmd)
 
-   <details>
-   <summary>Abstract</summary>
-   Abstract forthcoming.
-   </details>
-
-2. **China's "New Types of International Relations" in World Politics** *(2026, Manuscript in preparation)*
-
-   <details>
-   <summary>Abstract</summary>
-   Abstract forthcoming.
-   </details>
+2. **[China's "New Types of International Relations" in World Politics](research/ntir.qmd)** *(2026, Manuscript in preparation)* · [Project details →](research/ntir.qmd)

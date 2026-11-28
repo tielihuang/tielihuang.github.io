@@ -1,0 +1,21 @@
+---
+title: "New Types of International Relations"
+---
+
+## China's "New Types of International Relations" in World Politics
+
+*Working Paper · Manuscript in Preparation (2026)*  
+**Author:** Tieli Huang
+
+### Overview
+
+This project examines the origins, conceptual evolution, and multilateral institutionalization of China's **"New Type of International Relations" (NTIR)** framework in world politics. Moving beyond bilateral diplomatic statements, the paper investigates how Beijing promotes NTIR across multilateral institutions and evaluates how international organizations adopt, adapt, or contest its core principles.
+
+### Research Design & Methods
+
+* **Comparative Institutional Analysis:** Tracks references to NTIR and related cooperative framing across multiple multilateral venues.
+* **Methods:** Combines computational text analysis (in R and Python) with qualitative content analysis of official declarations, resolutions, and institutional documents.
+
+### Status
+
+* Manuscript in preparation (2026). *(Draft and abstract updates can be edited directly in `research/ntir.qmd`.)*

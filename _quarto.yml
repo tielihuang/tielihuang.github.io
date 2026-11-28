@@ -25,7 +25,9 @@ website:
       style: "docked"
       contents:
         - research/index.qmd
-        - auto: "research/*.qmd"
+        - research/dissertation.qmd
+        - research/same-venue.qmd
+        - research/ntir.qmd
     - id: teaching
       title: "Teaching"
       style: "docked"
