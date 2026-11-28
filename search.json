@@ -21,6 +21,28 @@
     "text": "Ph.D. Candidate (ABD)\nDepartment of Political Science\nUniversity of Massachusetts Amherst\ntielihuang@umass.edu\nCurriculum Vitae · GitHub"
   },
   {
+    "objectID": "research/ntir.html",
+    "href": "research/ntir.html",
+    "title": "New Types of International Relations",
+    "section": "",
+    "text": "Working Paper · Manuscript in Preparation (2026)\nAuthor: Tieli Huang\n\n\nThis project examines the origins, conceptual evolution, and multilateral institutionalization of China’s “New Type of International Relations” (NTIR) framework in world politics. Moving beyond bilateral diplomatic statements, the paper investigates how Beijing promotes NTIR across multilateral institutions and evaluates how international organizations adopt, adapt, or contest its core principles.\n\n\n\n\nComparative Institutional Analysis: Tracks references to NTIR and related cooperative framing across multiple multilateral venues.\nMethods: Combines computational text analysis (in R and Python) with qualitative content analysis of official declarations, resolutions, and institutional documents.\n\n\n\n\n\nManuscript in preparation (2026). (Draft and abstract updates can be edited directly in research/ntir.qmd.)",
+    "crumbs": [
+      "Research",
+      "New Types of International Relations"
+    ]
+  },
+  {
+    "objectID": "research/ntir.html#chinas-new-types-of-international-relations-in-world-politics",
+    "href": "research/ntir.html#chinas-new-types-of-international-relations-in-world-politics",
+    "title": "New Types of International Relations",
+    "section": "",
+    "text": "Working Paper · Manuscript in Preparation (2026)\nAuthor: Tieli Huang\n\n\nThis project examines the origins, conceptual evolution, and multilateral institutionalization of China’s “New Type of International Relations” (NTIR) framework in world politics. Moving beyond bilateral diplomatic statements, the paper investigates how Beijing promotes NTIR across multilateral institutions and evaluates how international organizations adopt, adapt, or contest its core principles.\n\n\n\n\nComparative Institutional Analysis: Tracks references to NTIR and related cooperative framing across multiple multilateral venues.\nMethods: Combines computational text analysis (in R and Python) with qualitative content analysis of official declarations, resolutions, and institutional documents.\n\n\n\n\n\nManuscript in preparation (2026). (Draft and abstract updates can be edited directly in research/ntir.qmd.)",
+    "crumbs": [
+      "Research",
+      "New Types of International Relations"
+    ]
+  },
+  {
     "objectID": "research/index.html",
     "href": "research/index.html",
     "title": "Research",
@@ -35,7 +57,7 @@
     "href": "research/index.html#dissertation",
     "title": "Research",
     "section": "Dissertation",
-    "text": "Dissertation\nChinese Concepts of World Order: From Rhetoric to Institutionalization\nDefense Expected: March 2027\nCommittee: MJ Peterson (Chair), Ka Zeng, Stephen R. Platt\nThis dissertation examines the extent to which Beijing’s alternative global governance concepts have been adopted and adapted across multilateral venues. The project empirically traces how these initiatives are reshaping the U.S.-led liberal international order.",
+    "text": "Dissertation\nChinese Concepts of World Order: From Rhetoric to Institutionalization\nDefense Expected: March 2027\nCommittee: MJ Peterson (Chair), Ka Zeng, Stephen R. Platt\nThis dissertation examines the extent to which Beijing’s alternative global governance concepts have been adopted and adapted across multilateral venues. The project empirically traces how these initiatives are reshaping the U.S.-led liberal international order. Project details →",
     "crumbs": [
       "Research"
     ]
@@ -45,7 +67,7 @@
     "href": "research/index.html#work-in-progress",
     "title": "Research",
     "section": "Work in Progress",
-    "text": "Work in Progress\n\nSame Venue, Different Depths? Tracking Chinese Diplomatic Concepts across UN Bodies (2026)\nManuscript in preparation.\n\n\nAbstract\n\nAbstract forthcoming.\n\nChina’s “New Types of International Relations” in World Politics (2026)\nManuscript in preparation.\n\n\nAbstract\n\nAbstract forthcoming.",
+    "text": "Work in Progress\n\nSame Venue, Different Depths? Tracking Chinese Diplomatic Concepts across UN Bodies (2026)\nManuscript in preparation · Project details →\nChina’s “New Types of International Relations” in World Politics (2026)\nManuscript in preparation · Project details →",
     "crumbs": [
       "Research"
     ]
@@ -68,6 +90,28 @@
     "text": "Grants\n\nConference Travel Grant, Department of Political Science, University of Massachusetts Amherst (2026)",
     "crumbs": [
       "Research"
+    ]
+  },
+  {
+    "objectID": "research/same-venue.html",
+    "href": "research/same-venue.html",
+    "title": "Same Venue, Different Depths?",
+    "section": "",
+    "text": "Working Paper · Manuscript in Preparation (2026)\nAuthor: Tieli Huang\n\n\nWhy do some state-promoted diplomatic concepts achieve deep institutional embedding within an international organization while others remain purely rhetorical inside the very same venue? This paper compares how China’s major global governance concepts—including the Community of Shared Future for Mankind (CSFM), New Type of International Relations (NTIR), and the Global Development Initiative (GDI)—are taken up across United Nations bodies.\n\n\n\n\nMeasurement: Applies an original four-point ordinal scale of institutional depth to distinguish surface-level references from procedural, programmatic, and normative adoption within the same institutional setting.\nData & Analysis: Combines automated text analysis in R and Python with systematic content analysis of multilateral UN records to trace cross-concept variation over time.\n\n\n\n\n\nManuscript in preparation (2026). (Draft and abstract updates can be edited directly in research/same-venue.qmd.)",
+    "crumbs": [
+      "Research",
+      "Same Venue, Different Depths?"
+    ]
+  },
+  {
+    "objectID": "research/same-venue.html#same-venue-different-depths-tracking-chinese-diplomatic-concepts-across-un-bodies",
+    "href": "research/same-venue.html#same-venue-different-depths-tracking-chinese-diplomatic-concepts-across-un-bodies",
+    "title": "Same Venue, Different Depths?",
+    "section": "",
+    "text": "Working Paper · Manuscript in Preparation (2026)\nAuthor: Tieli Huang\n\n\nWhy do some state-promoted diplomatic concepts achieve deep institutional embedding within an international organization while others remain purely rhetorical inside the very same venue? This paper compares how China’s major global governance concepts—including the Community of Shared Future for Mankind (CSFM), New Type of International Relations (NTIR), and the Global Development Initiative (GDI)—are taken up across United Nations bodies.\n\n\n\n\nMeasurement: Applies an original four-point ordinal scale of institutional depth to distinguish surface-level references from procedural, programmatic, and normative adoption within the same institutional setting.\nData & Analysis: Combines automated text analysis in R and Python with systematic content analysis of multilateral UN records to trace cross-concept variation over time.\n\n\n\n\n\nManuscript in preparation (2026). (Draft and abstract updates can be edited directly in research/same-venue.qmd.)",
+    "crumbs": [
+      "Research",
+      "Same Venue, Different Depths?"
     ]
   },
   {
